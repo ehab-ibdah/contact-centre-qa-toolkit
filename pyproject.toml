@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contact-centre-qa-toolkit"
+version = "0.1.0"
+description = "QA scorecards, calibration, CSAT/NPS, sample sizes and Erlang C staffing for contact centres"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Ehab Ibdah", email = "ehab.ibdah@outlook.com" }]
+keywords = ["contact-centre", "quality-assurance", "erlang-c", "csat", "nps", "workforce-management"]
+
+[project.scripts]
+ccqa = "ccqa.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
